@@ -1,0 +1,23 @@
+{
+  "retrieved": "2026-11-15",
+  "retrieval": "FxTwitter public post API",
+  "attribution": "XYEval is a strong match to the unnamed DeepMind paper; Harris provides no direct citation.",
+  "posts": [
+    {
+      "url": "https://x.com/harris_p10/status/2121652044725404036",
+      "id": "2121652044725404036",
+      "text": "Can confirm. Quick fixes and hints about how *you think* something should be fixed is counterproductive. \nFolks at GDM have actually written a paper on this by analyzing thinking traces. \nIn order to respect your instructions agents end up wasting a lot of tokens even when they know what you\u2019re suggesting is a bad solution",
+      "created_at": "Sat Nov 14 17:10:40 +0000 2026",
+      "replying_to": "poteto",
+      "replying_to_status": "2121646643124809848"
+    },
+    {
+      "url": "https://x.com/poteto/status/2121646643124809848",
+      "id": "2121646643124809848",
+      "text": "quick fixes considered harmful: you might be making your agents write worse code when you ask for the smallest or quickest possible change\n\nwhat seems like a harmless bandaid may lead to that pattern being copied by the next agent. before you know it that pattern has spread everywhere\n\nwe used to write bandaid fixes by hand because we rarely had the time to do the right thing. agents change this calculus. sometimes you want it to fix the root cause instead even if it\u2019s more invasive",
+      "created_at": "Sat Nov 14 16:49:12 +0000 2026",
+      "replying_to": null,
+      "replying_to_status": null
+    }
+  ]
+}

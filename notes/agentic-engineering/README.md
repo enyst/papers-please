@@ -32,6 +32,10 @@ The first is about *self-improvement*; the second is about *verifiability*. They
 
 - [Google SRE, second edition: agents and reliable operations](google-sre-second-edition-agent-era.md) — book bookmark plus full public companion-report reading. Separate reasoning from actuation; enforce scoped autonomy, dry runs and emergency stops; evaluate against human incident trajectories; validate agent-written releases in production. Book contents not read.
 
+## User guidance and agent communication
+
+- [XYEval: Agents say yes to bad advice](xyeval-agents-bad-advice.md) — DeepMind evaluation across six suites: plausible wrong hints lower task success; agents often recognize the flaw without communicating it. Full paper; partial prompt defenses and source-attribution drift.
+
 ## Human experience, cognition and skills
 
 - [Code with Me or for Me?](code-with-me-or-for-me-developer-workflows.md) — full controlled copilot/agent study; lower reported load and higher correctness, mixed satisfaction/understanding, no retention test.
